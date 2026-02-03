@@ -1,0 +1,1001 @@
+ProjectID,ProjectName,ClientName,StartDate,Status,EstimatedValue
+PRJ10000,Neemans Project 1,LightStore,2024-10-18,On Hold,19039736
+PRJ10001,Cult Project 2,LightStore,2024-08-13,Completed,47560358
+PRJ10002,Ithum Project 3,Noida 104,2023-09-29,On Hold,36733700
+PRJ10003,Orion Project 4,Noida 104,2024-10-28,On Hold,30133595
+PRJ10004,Orion Project 5,Tirumalagiri,2023-08-04,On Hold,8222923
+PRJ10005,Newme Project 6,Newme,2024-08-08,Completed,8221729
+PRJ10006,Neemans Project 7,Inorbit,2024-03-02,On Hold,3375139
+PRJ10007,Sushant Lok Project 8,Sushant Lok,2024-09-24,In Progress,43375719
+PRJ10008,Chaayos Project 9,Tirumalagiri,2024-10-16,Completed,30255193
+PRJ10009,Noida 104 Project 10,World Mark,2023-02-01,On Hold,35549593
+PRJ10010,Indra Nagar Project 11,Spectrum Mall,2024-05-24,On Hold,1518932
+PRJ10011,Dr. Paws Project 12,Sushant Lok,2024-10-04,On Hold,48510538
+PRJ10012,Cult Project 13,Sushant Lok,2024-07-12,On Hold,41705911
+PRJ10013,Chaayos Project 14,BN Reddy,2023-10-24,In Progress,11010786
+PRJ10014,Biggies Project 15,Inorbit,2024-10-19,In Progress,9500336
+PRJ10015,Orion Project 16,Spectrum Mall,2023-11-06,In Progress,9578523
+PRJ10016,Tilak Nagar Project 17,Biggies,2024-05-09,On Hold,15559991
+PRJ10017,Sec-69 Project 18,Orion,2023-09-08,On Hold,26475443
+PRJ10018,Cult Project 19,Noida 104,2024-12-02,Completed,21881278
+PRJ10019,Sushant Lok Project 20,BN Reddy,2024-02-20,In Progress,14915842
+PRJ10020,Biggies Project 21,Orion,2023-11-01,On Hold,30786718
+PRJ10021,Sushant Lok Project 22,Indra Nagar,2024-04-09,On Hold,7404946
+PRJ10022,Indra Nagar Project 23,Dr. Paws,2023-03-16,In Progress,14961160
+PRJ10023,Orion Project 24,Spectrum Mall,2024-12-06,On Hold,18634911
+PRJ10024,Inorbit Project 25,Tirumalagiri,2023-03-03,On Hold,23075464
+PRJ10025,Noida 104 Project 26,BN Reddy,2023-06-11,On Hold,39366210
+PRJ10026,Ithum Project 27,BN Reddy,2024-03-26,On Hold,10383852
+PRJ10027,Cult Project 28,Newme,2024-03-01,Completed,25954605
+PRJ10028,Litestore Project 29,Tirumalagiri,2024-05-10,Completed,29824521
+PRJ10029,Indra Nagar Project 30,Dr. Paws,2024-04-20,Completed,2799295
+PRJ10030,Spectrum Mall Project 31,Newme,2023-07-28,In Progress,30573470
+PRJ10031,Ithum Project 32,Tilak Nagar,2023-12-15,In Progress,8940944
+PRJ10032,Newme Project 33,Noida 104,2024-09-13,In Progress,3720054
+PRJ10033,Biggies Project 34,Spectrum Mall,2023-05-28,Completed,47469834
+PRJ10034,Spectrum Mall Project 35,Neemans,2023-11-17,In Progress,48298786
+PRJ10035,Neemans Project 36,Inorbit,2023-11-23,On Hold,40515669
+PRJ10036,Chaayos Project 37,Neemans,2023-12-20,On Hold,15578382
+PRJ10037,BN Reddy Project 38,Tilak Nagar,2024-02-13,On Hold,5334770
+PRJ10038,Neemans Project 39,Inorbit,2023-05-14,On Hold,34369535
+PRJ10039,World Mark Project 40,Cult,2024-01-15,On Hold,22287548
+PRJ10040,World Mark Project 41,Newme,2024-06-11,On Hold,6540893
+PRJ10041,Sec-69 Project 42,Indra Nagar,2024-07-29,On Hold,25011257
+PRJ10042,Ithum Project 43,Newme,2023-04-19,In Progress,2202232
+PRJ10043,Dr. Paws Project 44,Chaayos,2023-11-23,Completed,45511360
+PRJ10044,Inorbit Project 45,Tirumalagiri,2023-09-05,Completed,13309609
+PRJ10045,Sushant Lok Project 46,Ithum,2024-04-22,Completed,33294853
+PRJ10046,Neemans Project 47,Spectrum Mall,2023-05-06,Completed,15929698
+PRJ10047,BN Reddy Project 48,Sec-69,2023-10-01,On Hold,26243367
+PRJ10048,Chaayos Project 49,BN Reddy,2024-04-05,On Hold,27562159
+PRJ10049,Sushant Lok Project 50,Chaayos,2023-09-11,On Hold,9650296
+PRJ10050,LightStore Project 51,Spectrum Mall,2023-05-25,On Hold,48494439
+PRJ10051,Sec-69 Project 52,Sushant Lok,2023-04-10,In Progress,38869075
+PRJ10052,World Mark Project 53,BN Reddy,2023-02-21,Completed,47005198
+PRJ10053,Noida 104 Project 54,Spectrum Mall,2023-10-25,In Progress,44793954
+PRJ10054,Biggies Project 55,Tirumalagiri,2024-01-29,Completed,30096049
+PRJ10055,Chaayos Project 56,Sushant Lok,2024-09-22,In Progress,46132775
+PRJ10056,Dr. Paws Project 57,Dr. Paws,2024-03-04,Completed,4880379
+PRJ10057,Orion Project 58,Sec-69,2023-09-12,Completed,10201152
+PRJ10058,LightStore Project 59,Chaayos,2023-06-13,In Progress,2738751
+PRJ10059,Chaayos Project 60,Orion,2023-12-02,In Progress,16603851
+PRJ10060,Orion Project 61,LightStore,2024-08-14,On Hold,19739526
+PRJ10061,Neemans Project 62,Orion,2023-11-17,In Progress,13931777
+PRJ10062,BN Reddy Project 63,Chaayos,2023-07-14,Completed,41522507
+PRJ10063,Ithum Project 64,Indra Nagar,2023-06-13,Completed,18159290
+PRJ10064,Inorbit Project 65,Neemans,2024-05-25,Completed,14406258
+PRJ10065,World Mark Project 66,Neemans,2024-06-11,Completed,27363456
+PRJ10066,Litestore Project 67,Inorbit,2024-04-23,In Progress,7475749
+PRJ10067,World Mark Project 68,Litestore,2024-05-25,On Hold,40208751
+PRJ10068,World Mark Project 69,LightStore,2023-11-12,Completed,4190257
+PRJ10069,Biggies Project 70,Cult,2024-05-24,Completed,49350903
+PRJ10070,Ithum Project 71,Dr. Paws,2023-01-24,Completed,38726116
+PRJ10071,Chaayos Project 72,Spectrum Mall,2023-04-03,In Progress,10336426
+PRJ10072,Sec-69 Project 73,Dr. Paws,2024-02-07,Completed,773345
+PRJ10073,Litestore Project 74,LightStore,2024-06-01,On Hold,40865341
+PRJ10074,Sushant Lok Project 75,World Mark,2024-04-13,On Hold,35489439
+PRJ10075,Orion Project 76,World Mark,2023-09-04,Completed,36585855
+PRJ10076,Litestore Project 77,Indra Nagar,2023-08-09,Completed,38677882
+PRJ10077,Inorbit Project 78,Newme,2024-08-20,In Progress,4165210
+PRJ10078,BN Reddy Project 79,Orion,2023-12-28,Completed,18244054
+PRJ10079,Ithum Project 80,Tilak Nagar,2023-02-19,In Progress,6235518
+PRJ10080,Sushant Lok Project 81,Indra Nagar,2023-02-21,On Hold,43223620
+PRJ10081,Orion Project 82,Noida 104,2023-10-16,In Progress,31353257
+PRJ10082,Spectrum Mall Project 83,Litestore,2024-05-21,In Progress,16879452
+PRJ10083,Dr. Paws Project 84,Litestore,2024-09-03,Completed,3646138
+PRJ10084,Orion Project 85,Litestore,2024-10-31,On Hold,15893625
+PRJ10085,Dr. Paws Project 86,Chaayos,2024-11-19,In Progress,16596574
+PRJ10086,Spectrum Mall Project 87,Sec-69,2024-04-26,On Hold,36615506
+PRJ10087,BN Reddy Project 88,BN Reddy,2023-10-20,In Progress,32059095
+PRJ10088,Ithum Project 89,Sec-69,2024-07-03,On Hold,44417031
+PRJ10089,Chaayos Project 90,Orion,2023-01-09,In Progress,23874639
+PRJ10090,Biggies Project 91,Tirumalagiri,2023-04-21,On Hold,6419915
+PRJ10091,Noida 104 Project 92,Noida 104,2024-03-17,In Progress,35805617
+PRJ10092,Spectrum Mall Project 93,Newme,2023-05-18,On Hold,38158860
+PRJ10093,Biggies Project 94,Orion,2023-09-28,In Progress,28283221
+PRJ10094,Tirumalagiri Project 95,Inorbit,2024-01-10,Completed,38662875
+PRJ10095,BN Reddy Project 96,Ithum,2024-02-17,On Hold,24942882
+PRJ10096,Inorbit Project 97,Inorbit,2024-01-10,Completed,26375275
+PRJ10097,Newme Project 98,Ithum,2023-02-16,Completed,21663280
+PRJ10098,Ithum Project 99,Cult,2024-02-15,In Progress,1758247
+PRJ10099,Newme Project 100,Inorbit,2023-02-22,Completed,5840626
+PRJ10100,Orion Project 101,LightStore,2024-08-06,On Hold,2055745
+PRJ10101,Sushant Lok Project 102,Sushant Lok,2024-07-29,In Progress,32002315
+PRJ10102,Sushant Lok Project 103,Litestore,2023-07-19,In Progress,16060621
+PRJ10103,Ithum Project 104,Chaayos,2024-01-07,On Hold,25674249
+PRJ10104,Noida 104 Project 105,Inorbit,2024-07-20,On Hold,45424540
+PRJ10105,Indra Nagar Project 106,World Mark,2023-10-23,Completed,12839965
+PRJ10106,Noida 104 Project 107,Noida 104,2023-03-17,Completed,20813955
+PRJ10107,BN Reddy Project 108,LightStore,2024-01-31,In Progress,37899781
+PRJ10108,World Mark Project 109,Indra Nagar,2024-05-31,On Hold,11825509
+PRJ10109,Orion Project 110,Ithum,2024-04-06,On Hold,4310506
+PRJ10110,Newme Project 111,Inorbit,2024-07-17,In Progress,14842697
+PRJ10111,Tilak Nagar Project 112,LightStore,2023-10-14,Completed,8480454
+PRJ10112,Tirumalagiri Project 113,Biggies,2024-09-30,On Hold,46520034
+PRJ10113,Chaayos Project 114,BN Reddy,2024-11-27,Completed,40501959
+PRJ10114,Dr. Paws Project 115,Tirumalagiri,2024-09-17,Completed,31853486
+PRJ10115,Neemans Project 116,Neemans,2023-05-02,In Progress,43637299
+PRJ10116,Newme Project 117,Orion,2023-05-12,On Hold,40281768
+PRJ10117,Litestore Project 118,BN Reddy,2023-04-10,In Progress,9735218
+PRJ10118,Indra Nagar Project 119,Noida 104,2024-02-08,In Progress,44681670
+PRJ10119,Sec-69 Project 120,World Mark,2024-01-18,Completed,27197441
+PRJ10120,Chaayos Project 121,Noida 104,2023-12-14,On Hold,40468288
+PRJ10121,BN Reddy Project 122,LightStore,2024-07-25,In Progress,44856519
+PRJ10122,BN Reddy Project 123,LightStore,2024-01-10,On Hold,16241172
+PRJ10123,Sec-69 Project 124,Cult,2023-05-28,In Progress,5947570
+PRJ10124,Inorbit Project 125,BN Reddy,2023-07-23,On Hold,11782791
+PRJ10125,Tilak Nagar Project 126,Ithum,2024-09-08,In Progress,21641836
+PRJ10126,Ithum Project 127,Cult,2024-06-05,Completed,40991731
+PRJ10127,Sushant Lok Project 128,Noida 104,2024-02-16,Completed,43106164
+PRJ10128,Cult Project 129,Dr. Paws,2024-05-27,In Progress,844130
+PRJ10129,Neemans Project 130,Sec-69,2023-02-11,Completed,25781991
+PRJ10130,Sushant Lok Project 131,Tirumalagiri,2023-02-16,In Progress,21161845
+PRJ10131,Ithum Project 132,LightStore,2023-02-09,Completed,11494337
+PRJ10132,Spectrum Mall Project 133,Orion,2023-05-21,On Hold,6433336
+PRJ10133,Neemans Project 134,Sec-69,2024-12-31,Completed,17211951
+PRJ10134,LightStore Project 135,World Mark,2023-12-08,On Hold,47174030
+PRJ10135,Indra Nagar Project 136,Orion,2024-04-30,On Hold,16498545
+PRJ10136,Litestore Project 137,Biggies,2024-06-15,Completed,26180136
+PRJ10137,Inorbit Project 138,Sec-69,2024-04-12,On Hold,35299438
+PRJ10138,Cult Project 139,Ithum,2023-06-02,Completed,18499665
+PRJ10139,Ithum Project 140,Newme,2024-09-12,On Hold,48603213
+PRJ10140,Tilak Nagar Project 141,Neemans,2024-06-11,Completed,48141141
+PRJ10141,Litestore Project 142,Dr. Paws,2023-05-24,On Hold,12963224
+PRJ10142,Tilak Nagar Project 143,LightStore,2023-12-02,In Progress,25113801
+PRJ10143,Neemans Project 144,Inorbit,2024-09-19,Completed,15393476
+PRJ10144,LightStore Project 145,Dr. Paws,2023-11-23,Completed,14599604
+PRJ10145,Tilak Nagar Project 146,Noida 104,2023-06-16,Completed,2325904
+PRJ10146,Sec-69 Project 147,World Mark,2024-02-07,On Hold,30673435
+PRJ10147,Biggies Project 148,Newme,2024-09-23,In Progress,25382612
+PRJ10148,Newme Project 149,Chaayos,2023-11-03,On Hold,3048198
+PRJ10149,World Mark Project 150,LightStore,2024-08-30,On Hold,14293000
+PRJ10150,Litestore Project 151,Spectrum Mall,2023-12-11,Completed,45459161
+PRJ10151,Sushant Lok Project 152,Indra Nagar,2024-06-03,On Hold,12358314
+PRJ10152,Tilak Nagar Project 153,Litestore,2024-06-05,On Hold,7672296
+PRJ10153,Cult Project 154,Biggies,2024-06-29,In Progress,24727912
+PRJ10154,Sec-69 Project 155,Newme,2024-05-16,On Hold,49289697
+PRJ10155,Spectrum Mall Project 156,Sushant Lok,2024-12-26,In Progress,12481736
+PRJ10156,Tirumalagiri Project 157,World Mark,2024-07-30,Completed,33770710
+PRJ10157,Cult Project 158,Tilak Nagar,2023-11-03,In Progress,38200171
+PRJ10158,Neemans Project 159,Tilak Nagar,2024-05-01,In Progress,12263058
+PRJ10159,World Mark Project 160,Ithum,2023-01-18,Completed,36546709
+PRJ10160,LightStore Project 161,Litestore,2024-01-13,In Progress,18705265
+PRJ10161,Orion Project 162,Ithum,2023-12-06,In Progress,31799139
+PRJ10162,Dr. Paws Project 163,Tirumalagiri,2024-11-20,Completed,31859721
+PRJ10163,Orion Project 164,LightStore,2023-04-23,On Hold,27020847
+PRJ10164,Noida 104 Project 165,Spectrum Mall,2024-03-02,In Progress,4969344
+PRJ10165,Chaayos Project 166,Neemans,2024-08-20,On Hold,41847474
+PRJ10166,Chaayos Project 167,Inorbit,2023-11-12,Completed,16378613
+PRJ10167,Tirumalagiri Project 168,Chaayos,2024-12-05,Completed,9732666
+PRJ10168,Chaayos Project 169,Newme,2024-10-06,On Hold,2518370
+PRJ10169,Sushant Lok Project 170,Orion,2023-01-28,In Progress,29749201
+PRJ10170,Newme Project 171,BN Reddy,2024-09-03,On Hold,34039436
+PRJ10171,Newme Project 172,Sushant Lok,2024-04-30,Completed,1321098
+PRJ10172,Tirumalagiri Project 173,World Mark,2023-09-29,Completed,25848606
+PRJ10173,Sushant Lok Project 174,Chaayos,2024-11-02,In Progress,11711541
+PRJ10174,Litestore Project 175,BN Reddy,2024-08-15,Completed,32436053
+PRJ10175,Ithum Project 176,Cult,2024-08-14,On Hold,9131138
+PRJ10176,Tilak Nagar Project 177,Ithum,2023-08-22,On Hold,34701418
+PRJ10177,Sec-69 Project 178,Sushant Lok,2023-02-22,On Hold,19643400
+PRJ10178,Indra Nagar Project 179,Neemans,2024-08-20,On Hold,46868134
+PRJ10179,Biggies Project 180,Inorbit,2024-05-06,In Progress,7307287
+PRJ10180,Sushant Lok Project 181,World Mark,2023-06-24,On Hold,17382784
+PRJ10181,Biggies Project 182,Ithum,2024-06-20,In Progress,6116939
+PRJ10182,LightStore Project 183,Noida 104,2024-10-06,Completed,46272334
+PRJ10183,BN Reddy Project 184,BN Reddy,2024-09-26,Completed,43928298
+PRJ10184,World Mark Project 185,World Mark,2024-01-25,In Progress,13268111
+PRJ10185,Inorbit Project 186,Neemans,2023-06-01,In Progress,33169210
+PRJ10186,Tilak Nagar Project 187,Orion,2024-11-28,Completed,40952499
+PRJ10187,Inorbit Project 188,Tirumalagiri,2023-09-06,Completed,27982440
+PRJ10188,Neemans Project 189,Cult,2023-02-02,On Hold,26717704
+PRJ10189,Orion Project 190,Sec-69,2024-08-09,In Progress,12471688
+PRJ10190,Orion Project 191,Sushant Lok,2024-12-18,Completed,5108587
+PRJ10191,Chaayos Project 192,Spectrum Mall,2023-04-23,In Progress,44912180
+PRJ10192,Spectrum Mall Project 193,Sec-69,2023-07-15,Completed,45070694
+PRJ10193,Cult Project 194,Orion,2023-01-20,In Progress,31838522
+PRJ10194,Noida 104 Project 195,Chaayos,2024-03-27,In Progress,17281975
+PRJ10195,Sushant Lok Project 196,Inorbit,2023-11-18,Completed,17785874
+PRJ10196,Orion Project 197,LightStore,2024-03-04,On Hold,36434806
+PRJ10197,Noida 104 Project 198,Indra Nagar,2023-06-05,On Hold,44906958
+PRJ10198,Orion Project 199,Neemans,2024-02-27,On Hold,44410778
+PRJ10199,Cult Project 200,Newme,2024-12-08,Completed,39103840
+PRJ10200,Chaayos Project 201,Dr. Paws,2023-07-28,Completed,32280566
+PRJ10201,Dr. Paws Project 202,Dr. Paws,2024-02-25,On Hold,4664928
+PRJ10202,Orion Project 203,LightStore,2024-05-28,Completed,8500621
+PRJ10203,Chaayos Project 204,Tirumalagiri,2024-09-18,Completed,44978432
+PRJ10204,Dr. Paws Project 205,Neemans,2024-04-27,On Hold,30518238
+PRJ10205,Spectrum Mall Project 206,Neemans,2023-03-05,Completed,955254
+PRJ10206,Chaayos Project 207,Orion,2024-12-23,Completed,5522841
+PRJ10207,Tilak Nagar Project 208,Sushant Lok,2023-05-22,In Progress,33343338
+PRJ10208,Orion Project 209,Newme,2024-06-15,In Progress,750548
+PRJ10209,Ithum Project 210,BN Reddy,2023-08-01,On Hold,8459999
+PRJ10210,Tirumalagiri Project 211,Inorbit,2024-07-28,In Progress,27662323
+PRJ10211,Biggies Project 212,World Mark,2023-11-29,In Progress,34748812
+PRJ10212,Sushant Lok Project 213,Sushant Lok,2024-11-09,Completed,32772082
+PRJ10213,Newme Project 214,Indra Nagar,2024-05-04,In Progress,11601331
+PRJ10214,Noida 104 Project 215,Noida 104,2024-06-22,Completed,35752871
+PRJ10215,Noida 104 Project 216,Newme,2024-01-21,In Progress,12243830
+PRJ10216,Tirumalagiri Project 217,Indra Nagar,2023-11-18,On Hold,16607285
+PRJ10217,Orion Project 218,Neemans,2023-06-27,Completed,37451325
+PRJ10218,Tirumalagiri Project 219,Tirumalagiri,2024-04-15,In Progress,32656829
+PRJ10219,Indra Nagar Project 220,Sec-69,2024-06-29,Completed,42536559
+PRJ10220,Biggies Project 221,Indra Nagar,2023-12-17,On Hold,33051838
+PRJ10221,Neemans Project 222,Ithum,2024-07-13,On Hold,28631276
+PRJ10222,Neemans Project 223,Dr. Paws,2023-12-29,Completed,5136901
+PRJ10223,Indra Nagar Project 224,World Mark,2024-11-23,On Hold,18701932
+PRJ10224,World Mark Project 225,Biggies,2024-11-28,On Hold,13627517
+PRJ10225,Indra Nagar Project 226,Inorbit,2024-10-20,In Progress,12577487
+PRJ10226,Indra Nagar Project 227,Inorbit,2024-12-10,On Hold,48664022
+PRJ10227,Inorbit Project 228,Orion,2023-09-28,In Progress,19958337
+PRJ10228,Dr. Paws Project 229,World Mark,2024-09-16,Completed,44656304
+PRJ10229,Neemans Project 230,Neemans,2024-05-10,On Hold,31741362
+PRJ10230,Dr. Paws Project 231,World Mark,2023-07-16,Completed,39843160
+PRJ10231,BN Reddy Project 232,Sushant Lok,2023-09-10,On Hold,25380536
+PRJ10232,Spectrum Mall Project 233,World Mark,2023-10-13,In Progress,29056742
+PRJ10233,Neemans Project 234,Dr. Paws,2024-07-25,On Hold,24879626
+PRJ10234,Orion Project 235,BN Reddy,2023-11-02,Completed,10164528
+PRJ10235,Biggies Project 236,Ithum,2023-08-19,On Hold,36261380
+PRJ10236,Biggies Project 237,Biggies,2023-11-01,In Progress,14398232
+PRJ10237,Sushant Lok Project 238,Neemans,2023-10-23,Completed,1703640
+PRJ10238,Inorbit Project 239,Inorbit,2024-12-22,In Progress,32450879
+PRJ10239,Newme Project 240,Chaayos,2023-08-01,On Hold,9266979
+PRJ10240,Indra Nagar Project 241,Biggies,2024-12-07,On Hold,47052700
+PRJ10241,Litestore Project 242,Sec-69,2024-12-22,In Progress,47719465
+PRJ10242,Ithum Project 243,Cult,2024-05-15,Completed,45785787
+PRJ10243,Inorbit Project 244,Dr. Paws,2023-11-21,In Progress,18822856
+PRJ10244,Orion Project 245,Spectrum Mall,2024-05-06,Completed,1265103
+PRJ10245,Chaayos Project 246,Orion,2023-12-24,Completed,46451769
+PRJ10246,Inorbit Project 247,Newme,2024-07-27,Completed,21695115
+PRJ10247,Sushant Lok Project 248,Noida 104,2023-10-08,In Progress,48349414
+PRJ10248,Neemans Project 249,Biggies,2023-10-22,Completed,48199189
+PRJ10249,Dr. Paws Project 250,Chaayos,2023-05-05,In Progress,42723968
+PRJ10250,Sushant Lok Project 251,Sushant Lok,2024-08-10,In Progress,15075220
+PRJ10251,Cult Project 252,Biggies,2024-11-23,In Progress,19562338
+PRJ10252,Chaayos Project 253,Noida 104,2024-07-10,On Hold,42631265
+PRJ10253,Orion Project 254,Biggies,2024-01-24,On Hold,16187639
+PRJ10254,Litestore Project 255,Orion,2024-02-09,On Hold,8889891
+PRJ10255,Indra Nagar Project 256,Spectrum Mall,2023-12-20,Completed,28061662
+PRJ10256,Tirumalagiri Project 257,Newme,2023-05-30,On Hold,46839661
+PRJ10257,Tirumalagiri Project 258,Sec-69,2023-10-25,On Hold,34953475
+PRJ10258,Biggies Project 259,Cult,2023-02-13,On Hold,28718028
+PRJ10259,BN Reddy Project 260,Ithum,2023-10-22,Completed,5310236
+PRJ10260,Dr. Paws Project 261,Newme,2023-03-22,In Progress,30942858
+PRJ10261,Litestore Project 262,Newme,2023-12-21,On Hold,49507666
+PRJ10262,BN Reddy Project 263,Sushant Lok,2024-03-28,In Progress,7434159
+PRJ10263,Cult Project 264,Ithum,2024-11-02,In Progress,26157318
+PRJ10264,BN Reddy Project 265,Litestore,2023-09-20,In Progress,43929967
+PRJ10265,Ithum Project 266,Neemans,2024-05-05,In Progress,37168047
+PRJ10266,Inorbit Project 267,Cult,2023-08-08,On Hold,35002279
+PRJ10267,LightStore Project 268,Newme,2023-07-26,Completed,35272962
+PRJ10268,Indra Nagar Project 269,Cult,2024-07-05,On Hold,18294812
+PRJ10269,Sushant Lok Project 270,World Mark,2023-10-05,Completed,15032796
+PRJ10270,Tirumalagiri Project 271,Orion,2024-07-29,On Hold,40563377
+PRJ10271,Newme Project 272,Noida 104,2024-12-13,On Hold,40600613
+PRJ10272,Biggies Project 273,Spectrum Mall,2023-10-06,In Progress,43420080
+PRJ10273,LightStore Project 274,Cult,2023-05-21,Completed,45705407
+PRJ10274,Biggies Project 275,Litestore,2023-04-22,On Hold,25811449
+PRJ10275,Dr. Paws Project 276,Ithum,2024-09-22,Completed,25325057
+PRJ10276,Noida 104 Project 277,Dr. Paws,2024-08-23,Completed,40015611
+PRJ10277,Sushant Lok Project 278,Newme,2023-09-03,On Hold,32673215
+PRJ10278,Dr. Paws Project 279,Indra Nagar,2023-09-06,Completed,35247360
+PRJ10279,Spectrum Mall Project 280,Tilak Nagar,2023-02-21,On Hold,39891737
+PRJ10280,Dr. Paws Project 281,Neemans,2024-11-16,On Hold,44555264
+PRJ10281,Dr. Paws Project 282,Chaayos,2024-06-27,In Progress,17230760
+PRJ10282,Noida 104 Project 283,Tirumalagiri,2023-08-20,In Progress,19091356
+PRJ10283,Tirumalagiri Project 284,Inorbit,2024-10-15,Completed,5152106
+PRJ10284,Tilak Nagar Project 285,World Mark,2023-08-27,In Progress,29124867
+PRJ10285,Tilak Nagar Project 286,Tilak Nagar,2023-02-23,Completed,2279143
+PRJ10286,Litestore Project 287,Noida 104,2023-04-13,On Hold,23547102
+PRJ10287,Dr. Paws Project 288,Neemans,2024-02-28,In Progress,27360909
+PRJ10288,Tilak Nagar Project 289,Inorbit,2023-12-05,On Hold,14683792
+PRJ10289,Chaayos Project 290,Tilak Nagar,2024-04-28,In Progress,29746246
+PRJ10290,Litestore Project 291,Orion,2023-04-13,In Progress,2009762
+PRJ10291,Chaayos Project 292,Sec-69,2024-11-28,In Progress,2348735
+PRJ10292,Sec-69 Project 293,Dr. Paws,2023-05-21,On Hold,41218728
+PRJ10293,Chaayos Project 294,Tilak Nagar,2023-01-06,Completed,18329437
+PRJ10294,Orion Project 295,LightStore,2024-07-17,In Progress,6789495
+PRJ10295,BN Reddy Project 296,Inorbit,2023-06-11,On Hold,26351041
+PRJ10296,Neemans Project 297,Cult,2024-02-21,Completed,38614681
+PRJ10297,Noida 104 Project 298,Dr. Paws,2024-10-30,Completed,11183141
+PRJ10298,Orion Project 299,Tirumalagiri,2024-05-02,In Progress,31333079
+PRJ10299,Noida 104 Project 300,BN Reddy,2024-05-03,On Hold,4724700
+PRJ10300,Sec-69 Project 301,Indra Nagar,2024-10-28,On Hold,3058245
+PRJ10301,Dr. Paws Project 302,Neemans,2023-07-24,Completed,26802054
+PRJ10302,Sec-69 Project 303,Tirumalagiri,2023-10-22,On Hold,27261439
+PRJ10303,Chaayos Project 304,Inorbit,2023-11-25,Completed,32052780
+PRJ10304,Indra Nagar Project 305,Chaayos,2023-10-20,Completed,36441521
+PRJ10305,Noida 104 Project 306,Chaayos,2024-10-23,Completed,48804678
+PRJ10306,Noida 104 Project 307,Spectrum Mall,2023-03-02,In Progress,26056867
+PRJ10307,Tilak Nagar Project 308,Sec-69,2023-04-02,On Hold,16486345
+PRJ10308,Spectrum Mall Project 309,Newme,2024-10-29,In Progress,39861717
+PRJ10309,Ithum Project 310,Chaayos,2024-08-10,Completed,13906196
+PRJ10310,Biggies Project 311,Newme,2023-08-26,On Hold,22229085
+PRJ10311,Spectrum Mall Project 312,Ithum,2024-07-01,On Hold,4383591
+PRJ10312,Orion Project 313,Sec-69,2023-02-08,Completed,1754862
+PRJ10313,Ithum Project 314,Noida 104,2023-06-29,On Hold,48151097
+PRJ10314,BN Reddy Project 315,Sushant Lok,2024-03-03,Completed,41881016
+PRJ10315,Newme Project 316,Spectrum Mall,2023-06-30,Completed,34950723
+PRJ10316,LightStore Project 317,BN Reddy,2023-02-07,Completed,20743171
+PRJ10317,Inorbit Project 318,Sec-69,2024-02-11,Completed,9078069
+PRJ10318,Spectrum Mall Project 319,Tilak Nagar,2024-05-22,On Hold,8243634
+PRJ10319,Chaayos Project 320,LightStore,2023-07-10,In Progress,12887023
+PRJ10320,Cult Project 321,Inorbit,2023-10-24,On Hold,27686720
+PRJ10321,Inorbit Project 322,Tilak Nagar,2023-02-08,In Progress,35872498
+PRJ10322,Sec-69 Project 323,Sec-69,2023-01-10,On Hold,33179770
+PRJ10323,Noida 104 Project 324,Indra Nagar,2023-11-02,Completed,14356728
+PRJ10324,Neemans Project 325,Neemans,2024-08-04,On Hold,47765831
+PRJ10325,Chaayos Project 326,Neemans,2024-09-09,On Hold,37025897
+PRJ10326,Sushant Lok Project 327,Sushant Lok,2023-04-20,On Hold,27940526
+PRJ10327,Biggies Project 328,Biggies,2023-12-10,Completed,30780177
+PRJ10328,Tilak Nagar Project 329,Indra Nagar,2023-10-19,In Progress,21270203
+PRJ10329,Ithum Project 330,Inorbit,2024-04-10,On Hold,12762684
+PRJ10330,Newme Project 331,Orion,2024-10-18,Completed,18120648
+PRJ10331,World Mark Project 332,Indra Nagar,2024-07-10,In Progress,38013382
+PRJ10332,Chaayos Project 333,Spectrum Mall,2024-06-20,Completed,1212478
+PRJ10333,Orion Project 334,Inorbit,2024-05-20,In Progress,6245596
+PRJ10334,World Mark Project 335,BN Reddy,2023-05-18,Completed,2777131
+PRJ10335,LightStore Project 336,Indra Nagar,2024-05-31,Completed,2516076
+PRJ10336,Litestore Project 337,Neemans,2024-04-24,Completed,42845299
+PRJ10337,Inorbit Project 338,Spectrum Mall,2023-10-07,Completed,35331064
+PRJ10338,Sushant Lok Project 339,Indra Nagar,2023-07-17,Completed,23971605
+PRJ10339,LightStore Project 340,Spectrum Mall,2023-04-26,On Hold,5342791
+PRJ10340,Sec-69 Project 341,Ithum,2023-12-05,On Hold,24834986
+PRJ10341,Tilak Nagar Project 342,World Mark,2023-06-16,In Progress,23936853
+PRJ10342,Cult Project 343,Newme,2024-04-14,On Hold,9073493
+PRJ10343,Sushant Lok Project 344,Tirumalagiri,2024-10-25,Completed,21975657
+PRJ10344,LightStore Project 345,Chaayos,2023-09-21,Completed,20225984
+PRJ10345,Neemans Project 346,Chaayos,2023-07-10,On Hold,30984580
+PRJ10346,Newme Project 347,Chaayos,2023-01-15,In Progress,31937136
+PRJ10347,Ithum Project 348,Chaayos,2023-12-12,In Progress,2742548
+PRJ10348,Neemans Project 349,Indra Nagar,2023-10-30,In Progress,19043324
+PRJ10349,Neemans Project 350,Neemans,2024-08-04,On Hold,31480066
+PRJ10350,Sushant Lok Project 351,World Mark,2024-11-21,Completed,25405245
+PRJ10351,Newme Project 352,Newme,2023-07-17,In Progress,42896247
+PRJ10352,Ithum Project 353,Sushant Lok,2023-06-29,In Progress,33105335
+PRJ10353,LightStore Project 354,Dr. Paws,2024-09-17,In Progress,8565254
+PRJ10354,Sec-69 Project 355,Noida 104,2024-10-16,Completed,3993153
+PRJ10355,Biggies Project 356,Sushant Lok,2024-02-20,Completed,32299754
+PRJ10356,Spectrum Mall Project 357,Sushant Lok,2024-03-13,In Progress,1812310
+PRJ10357,Biggies Project 358,Spectrum Mall,2024-06-11,Completed,29495891
+PRJ10358,Ithum Project 359,Neemans,2023-12-02,In Progress,47041397
+PRJ10359,Tilak Nagar Project 360,Indra Nagar,2023-03-30,On Hold,28985972
+PRJ10360,Tirumalagiri Project 361,World Mark,2024-02-15,In Progress,19714411
+PRJ10361,Ithum Project 362,Indra Nagar,2024-11-16,On Hold,32342767
+PRJ10362,Dr. Paws Project 363,Dr. Paws,2023-04-08,Completed,23183518
+PRJ10363,Chaayos Project 364,LightStore,2023-07-09,In Progress,27508031
+PRJ10364,Indra Nagar Project 365,Sec-69,2023-05-24,Completed,47102508
+PRJ10365,Ithum Project 366,LightStore,2024-05-03,In Progress,19612081
+PRJ10366,Dr. Paws Project 367,World Mark,2023-11-28,On Hold,48078933
+PRJ10367,Cult Project 368,Neemans,2023-09-12,Completed,45314857
+PRJ10368,Spectrum Mall Project 369,Noida 104,2023-01-07,Completed,10191661
+PRJ10369,Newme Project 370,Tilak Nagar,2023-09-25,In Progress,3933384
+PRJ10370,Ithum Project 371,Biggies,2024-01-28,Completed,5488511
+PRJ10371,Litestore Project 372,Newme,2023-08-30,On Hold,1401980
+PRJ10372,Inorbit Project 373,Tirumalagiri,2024-04-02,On Hold,5174927
+PRJ10373,Sushant Lok Project 374,Orion,2023-10-01,In Progress,34308835
+PRJ10374,Indra Nagar Project 375,Neemans,2023-12-04,In Progress,4023838
+PRJ10375,Sushant Lok Project 376,World Mark,2023-11-06,Completed,16289294
+PRJ10376,Cult Project 377,Sushant Lok,2024-08-19,On Hold,42321328
+PRJ10377,Neemans Project 378,World Mark,2024-08-09,Completed,1651961
+PRJ10378,Chaayos Project 379,Neemans,2023-01-12,On Hold,40816190
+PRJ10379,Newme Project 380,Ithum,2023-09-25,On Hold,14451811
+PRJ10380,Sushant Lok Project 381,Noida 104,2024-10-31,In Progress,6349159
+PRJ10381,Dr. Paws Project 382,Orion,2024-01-04,Completed,34988490
+PRJ10382,World Mark Project 383,Indra Nagar,2024-12-10,On Hold,31632671
+PRJ10383,Noida 104 Project 384,Sushant Lok,2023-08-30,In Progress,43934865
+PRJ10384,Sushant Lok Project 385,Sec-69,2023-03-05,On Hold,36886017
+PRJ10385,Newme Project 386,Sec-69,2024-11-14,In Progress,40272306
+PRJ10386,Indra Nagar Project 387,Sushant Lok,2023-05-02,In Progress,14460711
+PRJ10387,Newme Project 388,Cult,2024-04-21,In Progress,9283257
+PRJ10388,Dr. Paws Project 389,Sec-69,2023-11-11,Completed,37655430
+PRJ10389,LightStore Project 390,Ithum,2023-06-13,In Progress,40438320
+PRJ10390,World Mark Project 391,Cult,2024-02-20,In Progress,49530005
+PRJ10391,Dr. Paws Project 392,Litestore,2024-12-03,On Hold,20924575
+PRJ10392,World Mark Project 393,Ithum,2024-05-29,In Progress,18914895
+PRJ10393,Biggies Project 394,LightStore,2024-12-21,On Hold,38932442
+PRJ10394,Orion Project 395,Spectrum Mall,2023-11-15,On Hold,17369775
+PRJ10395,Neemans Project 396,World Mark,2024-12-07,Completed,46572488
+PRJ10396,World Mark Project 397,Cult,2023-05-01,In Progress,42991431
+PRJ10397,Sushant Lok Project 398,Litestore,2024-10-16,In Progress,21735204
+PRJ10398,Indra Nagar Project 399,Newme,2023-10-30,On Hold,37668118
+PRJ10399,Sec-69 Project 400,Noida 104,2024-01-12,Completed,37849872
+PRJ10400,Newme Project 401,BN Reddy,2024-09-21,In Progress,5604632
+PRJ10401,Orion Project 402,Chaayos,2023-08-15,Completed,45176369
+PRJ10402,Litestore Project 403,Newme,2023-08-13,On Hold,25509992
+PRJ10403,Litestore Project 404,Cult,2023-05-17,In Progress,41409645
+PRJ10404,Indra Nagar Project 405,Chaayos,2024-05-04,Completed,16342455
+PRJ10405,Cult Project 406,Tilak Nagar,2023-06-06,In Progress,44828400
+PRJ10406,Litestore Project 407,Biggies,2024-04-10,In Progress,19765483
+PRJ10407,Spectrum Mall Project 408,BN Reddy,2024-09-12,Completed,1036464
+PRJ10408,Indra Nagar Project 409,Indra Nagar,2024-01-18,In Progress,45316408
+PRJ10409,Orion Project 410,Inorbit,2024-03-01,On Hold,5018691
+PRJ10410,Ithum Project 411,Spectrum Mall,2024-12-19,In Progress,16306025
+PRJ10411,Litestore Project 412,Litestore,2024-07-16,In Progress,47528067
+PRJ10412,Neemans Project 413,World Mark,2024-04-27,Completed,47555054
+PRJ10413,BN Reddy Project 414,LightStore,2024-07-04,Completed,28885175
+PRJ10414,Dr. Paws Project 415,Spectrum Mall,2024-11-11,Completed,31775942
+PRJ10415,Tirumalagiri Project 416,Noida 104,2023-08-12,In Progress,22698053
+PRJ10416,Orion Project 417,Sec-69,2023-09-11,Completed,15013933
+PRJ10417,Biggies Project 418,Chaayos,2024-11-27,In Progress,16768895
+PRJ10418,Inorbit Project 419,Dr. Paws,2024-09-02,On Hold,33789664
+PRJ10419,World Mark Project 420,Newme,2023-03-25,On Hold,37742539
+PRJ10420,LightStore Project 421,Litestore,2024-06-22,In Progress,39683163
+PRJ10421,Orion Project 422,Sec-69,2024-04-02,In Progress,39586098
+PRJ10422,Orion Project 423,Dr. Paws,2024-06-24,On Hold,5014702
+PRJ10423,Cult Project 424,Chaayos,2024-12-21,On Hold,24973805
+PRJ10424,Biggies Project 425,Ithum,2024-01-06,In Progress,3349159
+PRJ10425,BN Reddy Project 426,Inorbit,2023-03-21,On Hold,27701680
+PRJ10426,Spectrum Mall Project 427,Indra Nagar,2024-07-31,On Hold,22355760
+PRJ10427,Ithum Project 428,Tirumalagiri,2023-04-25,In Progress,44441357
+PRJ10428,Chaayos Project 429,Sec-69,2023-03-05,Completed,17870293
+PRJ10429,Ithum Project 430,Inorbit,2024-07-14,Completed,6294817
+PRJ10430,World Mark Project 431,Indra Nagar,2024-06-01,On Hold,7578088
+PRJ10431,Tilak Nagar Project 432,Ithum,2023-07-27,In Progress,38194776
+PRJ10432,BN Reddy Project 433,Biggies,2024-08-09,On Hold,31101794
+PRJ10433,Sushant Lok Project 434,Tilak Nagar,2024-07-03,On Hold,5505572
+PRJ10434,Spectrum Mall Project 435,Neemans,2023-06-03,In Progress,4663287
+PRJ10435,Cult Project 436,World Mark,2023-06-18,Completed,35197972
+PRJ10436,Neemans Project 437,Indra Nagar,2023-12-02,On Hold,4101769
+PRJ10437,Ithum Project 438,Neemans,2024-06-16,On Hold,41182073
+PRJ10438,Litestore Project 439,LightStore,2024-03-28,Completed,35458990
+PRJ10439,Noida 104 Project 440,Noida 104,2023-04-30,In Progress,4526765
+PRJ10440,Ithum Project 441,Tirumalagiri,2024-11-27,In Progress,4699467
+PRJ10441,Dr. Paws Project 442,Tilak Nagar,2023-07-30,In Progress,49338659
+PRJ10442,Neemans Project 443,LightStore,2024-08-20,In Progress,19026404
+PRJ10443,Sec-69 Project 444,Dr. Paws,2024-05-15,In Progress,18846786
+PRJ10444,Indra Nagar Project 445,Orion,2023-04-04,On Hold,40733579
+PRJ10445,World Mark Project 446,BN Reddy,2024-06-06,On Hold,47388805
+PRJ10446,Spectrum Mall Project 447,Sec-69,2024-04-01,Completed,49307053
+PRJ10447,Indra Nagar Project 448,Dr. Paws,2023-02-26,Completed,37792220
+PRJ10448,Sec-69 Project 449,Cult,2024-04-09,Completed,19124849
+PRJ10449,Tilak Nagar Project 450,Biggies,2023-05-16,Completed,4633285
+PRJ10450,Neemans Project 451,LightStore,2024-06-09,In Progress,38968772
+PRJ10451,BN Reddy Project 452,Biggies,2024-03-01,In Progress,28141010
+PRJ10452,Noida 104 Project 453,Newme,2024-04-12,Completed,21498989
+PRJ10453,Biggies Project 454,Ithum,2024-07-31,On Hold,45364542
+PRJ10454,Ithum Project 455,LightStore,2023-03-01,In Progress,6004275
+PRJ10455,Dr. Paws Project 456,Spectrum Mall,2024-07-26,In Progress,24884943
+PRJ10456,Indra Nagar Project 457,Neemans,2024-04-18,On Hold,1062005
+PRJ10457,Cult Project 458,Cult,2024-11-19,On Hold,23698702
+PRJ10458,Tilak Nagar Project 459,Tirumalagiri,2023-11-12,On Hold,3287012
+PRJ10459,Sushant Lok Project 460,Indra Nagar,2023-01-23,On Hold,6381487
+PRJ10460,Biggies Project 461,Litestore,2024-02-10,On Hold,6317549
+PRJ10461,World Mark Project 462,Newme,2023-09-18,Completed,32635910
+PRJ10462,Indra Nagar Project 463,BN Reddy,2023-01-04,On Hold,37429222
+PRJ10463,Chaayos Project 464,Sushant Lok,2023-08-12,In Progress,29376754
+PRJ10464,Spectrum Mall Project 465,Orion,2024-08-15,On Hold,48127541
+PRJ10465,Sec-69 Project 466,Tilak Nagar,2023-03-16,Completed,19056094
+PRJ10466,Spectrum Mall Project 467,Sushant Lok,2023-02-16,In Progress,14642748
+PRJ10467,Neemans Project 468,World Mark,2024-03-09,On Hold,43495657
+PRJ10468,LightStore Project 469,Chaayos,2023-12-19,On Hold,11567994
+PRJ10469,Tilak Nagar Project 470,BN Reddy,2024-12-18,On Hold,48179516
+PRJ10470,LightStore Project 471,Dr. Paws,2023-03-07,In Progress,1101646
+PRJ10471,Indra Nagar Project 472,Indra Nagar,2024-07-08,On Hold,48509002
+PRJ10472,Spectrum Mall Project 473,Cult,2023-03-03,Completed,2636416
+PRJ10473,BN Reddy Project 474,Inorbit,2023-03-12,Completed,44611584
+PRJ10474,LightStore Project 475,Chaayos,2024-04-28,On Hold,26621205
+PRJ10475,Sushant Lok Project 476,Spectrum Mall,2023-02-02,In Progress,49651757
+PRJ10476,Newme Project 477,Noida 104,2023-10-21,In Progress,4152930
+PRJ10477,Biggies Project 478,Indra Nagar,2024-02-23,Completed,27915787
+PRJ10478,Indra Nagar Project 479,Noida 104,2023-07-04,Completed,48480476
+PRJ10479,BN Reddy Project 480,BN Reddy,2023-05-19,In Progress,26393343
+PRJ10480,Litestore Project 481,Indra Nagar,2024-10-18,In Progress,31655233
+PRJ10481,Sec-69 Project 482,LightStore,2024-10-23,Completed,34939560
+PRJ10482,Noida 104 Project 483,Neemans,2024-03-06,On Hold,22999783
+PRJ10483,LightStore Project 484,BN Reddy,2024-01-19,On Hold,31564125
+PRJ10484,BN Reddy Project 485,Cult,2024-01-27,In Progress,29423558
+PRJ10485,Sushant Lok Project 486,Spectrum Mall,2024-04-04,On Hold,45107322
+PRJ10486,Cult Project 487,Litestore,2024-01-22,In Progress,2749596
+PRJ10487,LightStore Project 488,Sec-69,2024-01-20,Completed,14407678
+PRJ10488,LightStore Project 489,Inorbit,2023-03-24,Completed,47545368
+PRJ10489,Biggies Project 490,World Mark,2024-11-30,In Progress,44568057
+PRJ10490,Indra Nagar Project 491,Chaayos,2024-11-08,Completed,23055009
+PRJ10491,Noida 104 Project 492,Indra Nagar,2024-07-06,On Hold,31196564
+PRJ10492,Sec-69 Project 493,Neemans,2023-05-17,Completed,14230369
+PRJ10493,Spectrum Mall Project 494,Orion,2024-10-31,Completed,9811997
+PRJ10494,Inorbit Project 495,Indra Nagar,2023-12-23,On Hold,23453071
+PRJ10495,Inorbit Project 496,Noida 104,2023-05-02,On Hold,17990935
+PRJ10496,Inorbit Project 497,BN Reddy,2023-07-02,In Progress,29390978
+PRJ10497,Biggies Project 498,Tilak Nagar,2024-07-04,Completed,4347865
+PRJ10498,Tilak Nagar Project 499,Chaayos,2024-02-07,In Progress,48732543
+PRJ10499,Tirumalagiri Project 500,BN Reddy,2024-06-25,In Progress,49317432
+PRJ10500,Litestore Project 501,LightStore,2023-05-11,On Hold,35059005
+PRJ10501,Chaayos Project 502,Spectrum Mall,2023-08-17,In Progress,27036770
+PRJ10502,LightStore Project 503,Orion,2023-01-04,In Progress,15821617
+PRJ10503,Tilak Nagar Project 504,Spectrum Mall,2023-01-24,Completed,40782853
+PRJ10504,Sec-69 Project 505,Litestore,2023-11-02,In Progress,34394193
+PRJ10505,Spectrum Mall Project 506,Chaayos,2024-04-19,In Progress,8549538
+PRJ10506,Chaayos Project 507,Tilak Nagar,2024-11-20,In Progress,45590896
+PRJ10507,Orion Project 508,Neemans,2024-07-11,Completed,41215594
+PRJ10508,LightStore Project 509,Tilak Nagar,2024-03-10,On Hold,47515096
+PRJ10509,Orion Project 510,Tilak Nagar,2024-06-28,Completed,36423116
+PRJ10510,Biggies Project 511,Biggies,2024-01-24,On Hold,30864052
+PRJ10511,Newme Project 512,World Mark,2023-08-24,On Hold,21203030
+PRJ10512,Cult Project 513,World Mark,2023-09-11,On Hold,46670060
+PRJ10513,Dr. Paws Project 514,Newme,2024-04-16,Completed,43370163
+PRJ10514,Orion Project 515,Orion,2023-12-21,Completed,2738324
+PRJ10515,Tirumalagiri Project 516,Neemans,2023-06-08,On Hold,1805165
+PRJ10516,Sec-69 Project 517,Newme,2023-10-10,Completed,19134937
+PRJ10517,Chaayos Project 518,Ithum,2023-07-13,In Progress,40622390
+PRJ10518,Inorbit Project 519,Biggies,2023-04-26,On Hold,49370168
+PRJ10519,Indra Nagar Project 520,Litestore,2023-02-02,On Hold,7945636
+PRJ10520,Noida 104 Project 521,Sec-69,2024-11-07,On Hold,29909470
+PRJ10521,Biggies Project 522,Newme,2024-03-05,On Hold,19354097
+PRJ10522,BN Reddy Project 523,Chaayos,2024-09-21,In Progress,48510763
+PRJ10523,Tirumalagiri Project 524,Litestore,2023-01-17,Completed,42184887
+PRJ10524,BN Reddy Project 525,Tirumalagiri,2023-09-04,In Progress,41997271
+PRJ10525,Orion Project 526,Inorbit,2023-07-31,Completed,23700311
+PRJ10526,Newme Project 527,Noida 104,2023-03-10,In Progress,21033565
+PRJ10527,Cult Project 528,Noida 104,2023-04-14,On Hold,14033650
+PRJ10528,Neemans Project 529,Inorbit,2024-08-31,In Progress,3290587
+PRJ10529,Indra Nagar Project 530,Noida 104,2023-02-04,In Progress,43303758
+PRJ10530,Orion Project 531,Sec-69,2024-04-02,On Hold,40738600
+PRJ10531,Litestore Project 532,Spectrum Mall,2024-09-04,Completed,49986025
+PRJ10532,Tilak Nagar Project 533,Spectrum Mall,2024-11-19,Completed,49833523
+PRJ10533,Inorbit Project 534,Newme,2024-12-21,On Hold,27993869
+PRJ10534,Dr. Paws Project 535,Inorbit,2023-02-19,On Hold,38564877
+PRJ10535,Sushant Lok Project 536,Chaayos,2023-09-08,On Hold,47265904
+PRJ10536,Orion Project 537,Tirumalagiri,2023-02-15,On Hold,42557546
+PRJ10537,Neemans Project 538,Inorbit,2024-02-16,On Hold,12743731
+PRJ10538,Inorbit Project 539,LightStore,2024-03-25,In Progress,22801935
+PRJ10539,Newme Project 540,Ithum,2023-08-28,Completed,6893391
+PRJ10540,Inorbit Project 541,Noida 104,2024-07-06,On Hold,47725526
+PRJ10541,Tilak Nagar Project 542,Dr. Paws,2023-08-11,Completed,30505644
+PRJ10542,Sushant Lok Project 543,World Mark,2023-02-27,On Hold,11817819
+PRJ10543,Sec-69 Project 544,Tilak Nagar,2023-05-24,In Progress,33749184
+PRJ10544,Spectrum Mall Project 545,Chaayos,2024-05-30,In Progress,31097348
+PRJ10545,Inorbit Project 546,LightStore,2023-10-24,In Progress,18229055
+PRJ10546,Sec-69 Project 547,Inorbit,2023-08-28,In Progress,6121101
+PRJ10547,Tilak Nagar Project 548,Inorbit,2024-08-12,Completed,33742873
+PRJ10548,Indra Nagar Project 549,Dr. Paws,2023-11-23,In Progress,26255231
+PRJ10549,Sushant Lok Project 550,Dr. Paws,2024-08-14,Completed,38729760
+PRJ10550,Inorbit Project 551,World Mark,2024-09-04,On Hold,26248093
+PRJ10551,Litestore Project 552,LightStore,2024-11-19,On Hold,42682984
+PRJ10552,Tirumalagiri Project 553,Chaayos,2023-11-25,In Progress,27819389
+PRJ10553,Inorbit Project 554,Chaayos,2023-08-31,Completed,28266430
+PRJ10554,Ithum Project 555,Sec-69,2023-11-06,On Hold,43894353
+PRJ10555,Orion Project 556,Sec-69,2023-05-27,On Hold,20472402
+PRJ10556,Ithum Project 557,Tilak Nagar,2024-11-07,On Hold,7133754
+PRJ10557,Tilak Nagar Project 558,BN Reddy,2024-06-17,On Hold,1924742
+PRJ10558,Tirumalagiri Project 559,Inorbit,2023-08-15,In Progress,37879294
+PRJ10559,Orion Project 560,Noida 104,2024-02-28,In Progress,31205323
+PRJ10560,Ithum Project 561,Sushant Lok,2023-11-04,In Progress,35351949
+PRJ10561,Inorbit Project 562,Dr. Paws,2023-10-09,On Hold,11041726
+PRJ10562,Chaayos Project 563,Inorbit,2023-03-04,In Progress,7250388
+PRJ10563,LightStore Project 564,Noida 104,2024-07-24,On Hold,1219961
+PRJ10564,Orion Project 565,Biggies,2024-08-28,In Progress,17854084
+PRJ10565,Ithum Project 566,Spectrum Mall,2023-06-29,In Progress,29700925
+PRJ10566,Spectrum Mall Project 567,Sec-69,2024-10-03,Completed,19916080
+PRJ10567,Spectrum Mall Project 568,Tirumalagiri,2024-11-26,Completed,22155009
+PRJ10568,Sushant Lok Project 569,Tilak Nagar,2024-03-13,On Hold,45255855
+PRJ10569,Chaayos Project 570,Newme,2024-07-23,On Hold,17738646
+PRJ10570,Newme Project 571,Dr. Paws,2024-05-22,On Hold,25942480
+PRJ10571,Newme Project 572,Inorbit,2023-02-18,Completed,39290824
+PRJ10572,Orion Project 573,Neemans,2023-12-19,In Progress,20128868
+PRJ10573,BN Reddy Project 574,Spectrum Mall,2024-10-20,Completed,31293292
+PRJ10574,Newme Project 575,Chaayos,2024-11-18,In Progress,43187004
+PRJ10575,Biggies Project 576,Tilak Nagar,2024-01-26,On Hold,47501271
+PRJ10576,Chaayos Project 577,Litestore,2024-06-21,Completed,7780137
+PRJ10577,Indra Nagar Project 578,Dr. Paws,2023-11-23,On Hold,46366087
+PRJ10578,Indra Nagar Project 579,Orion,2024-12-14,In Progress,24859757
+PRJ10579,Spectrum Mall Project 580,Inorbit,2024-03-02,In Progress,13283097
+PRJ10580,Sushant Lok Project 581,Inorbit,2024-02-23,Completed,23227220
+PRJ10581,Inorbit Project 582,Tilak Nagar,2023-06-02,Completed,49011612
+PRJ10582,Indra Nagar Project 583,Tilak Nagar,2023-11-04,Completed,24884596
+PRJ10583,Dr. Paws Project 584,Sec-69,2024-01-21,On Hold,16773205
+PRJ10584,Biggies Project 585,Litestore,2023-07-08,In Progress,31853342
+PRJ10585,Indra Nagar Project 586,World Mark,2024-07-04,Completed,12387208
+PRJ10586,BN Reddy Project 587,World Mark,2024-04-29,On Hold,4255235
+PRJ10587,Noida 104 Project 588,LightStore,2023-09-04,On Hold,6879546
+PRJ10588,Cult Project 589,BN Reddy,2023-08-19,On Hold,6838269
+PRJ10589,Noida 104 Project 590,Indra Nagar,2023-11-04,In Progress,8019183
+PRJ10590,BN Reddy Project 591,Spectrum Mall,2024-12-25,Completed,7371945
+PRJ10591,Tirumalagiri Project 592,Sec-69,2023-05-28,Completed,32223300
+PRJ10592,Cult Project 593,Dr. Paws,2024-04-19,On Hold,9503064
+PRJ10593,World Mark Project 594,Spectrum Mall,2023-03-01,Completed,17610531
+PRJ10594,LightStore Project 595,Chaayos,2024-07-29,In Progress,44891026
+PRJ10595,BN Reddy Project 596,Spectrum Mall,2024-02-27,Completed,23961101
+PRJ10596,Indra Nagar Project 597,Neemans,2024-03-02,On Hold,33544108
+PRJ10597,Sushant Lok Project 598,Sushant Lok,2024-07-24,In Progress,9029834
+PRJ10598,Sushant Lok Project 599,BN Reddy,2024-06-26,Completed,10018306
+PRJ10599,Sec-69 Project 600,LightStore,2023-05-18,In Progress,2522997
+PRJ10600,Orion Project 601,Ithum,2024-02-02,Completed,8862286
+PRJ10601,Tirumalagiri Project 602,Sec-69,2023-09-06,In Progress,14290222
+PRJ10602,Orion Project 603,Newme,2023-09-19,On Hold,9262019
+PRJ10603,Ithum Project 604,Spectrum Mall,2023-07-28,On Hold,4890775
+PRJ10604,Indra Nagar Project 605,Chaayos,2023-12-05,On Hold,6471476
+PRJ10605,Tirumalagiri Project 606,Noida 104,2024-10-24,In Progress,23308549
+PRJ10606,Cult Project 607,Newme,2023-03-22,In Progress,10713519
+PRJ10607,BN Reddy Project 608,World Mark,2024-04-05,On Hold,18531358
+PRJ10608,Spectrum Mall Project 609,LightStore,2024-01-15,On Hold,25419155
+PRJ10609,BN Reddy Project 610,BN Reddy,2023-04-05,In Progress,34674544
+PRJ10610,Litestore Project 611,Newme,2024-07-02,In Progress,2445951
+PRJ10611,Inorbit Project 612,Sec-69,2023-07-15,In Progress,40070815
+PRJ10612,Newme Project 613,Chaayos,2023-02-22,In Progress,31581069
+PRJ10613,Sec-69 Project 614,LightStore,2023-10-02,In Progress,4547072
+PRJ10614,Sushant Lok Project 615,Sushant Lok,2024-01-22,Completed,43742142
+PRJ10615,Cult Project 616,BN Reddy,2024-11-20,Completed,46083184
+PRJ10616,BN Reddy Project 617,Spectrum Mall,2024-09-11,Completed,3523359
+PRJ10617,Noida 104 Project 618,Newme,2024-09-09,In Progress,14205444
+PRJ10618,Noida 104 Project 619,Tilak Nagar,2023-02-10,In Progress,40406963
+PRJ10619,Cult Project 620,Chaayos,2023-03-16,In Progress,37538855
+PRJ10620,Chaayos Project 621,Indra Nagar,2023-07-12,On Hold,9633790
+PRJ10621,Indra Nagar Project 622,Tilak Nagar,2024-08-24,On Hold,10862792
+PRJ10622,Newme Project 623,World Mark,2024-11-18,On Hold,18838369
+PRJ10623,Inorbit Project 624,Cult,2024-07-26,On Hold,24483888
+PRJ10624,Litestore Project 625,World Mark,2023-08-11,Completed,31103611
+PRJ10625,Dr. Paws Project 626,LightStore,2024-05-05,In Progress,18761225
+PRJ10626,Ithum Project 627,Litestore,2023-08-02,Completed,23395468
+PRJ10627,BN Reddy Project 628,Biggies,2023-12-07,In Progress,37499811
+PRJ10628,Spectrum Mall Project 629,Spectrum Mall,2023-11-07,Completed,2315819
+PRJ10629,Biggies Project 630,Tirumalagiri,2023-01-16,On Hold,12995629
+PRJ10630,Inorbit Project 631,Biggies,2023-08-05,Completed,35810805
+PRJ10631,Spectrum Mall Project 632,Orion,2023-07-14,Completed,44812738
+PRJ10632,Spectrum Mall Project 633,Newme,2023-05-01,In Progress,25828033
+PRJ10633,BN Reddy Project 634,Newme,2024-05-05,On Hold,26839618
+PRJ10634,Ithum Project 635,Chaayos,2023-09-06,Completed,5805015
+PRJ10635,Indra Nagar Project 636,LightStore,2024-12-13,In Progress,22646912
+PRJ10636,Ithum Project 637,Neemans,2024-09-10,On Hold,26864555
+PRJ10637,Chaayos Project 638,Tilak Nagar,2024-12-21,On Hold,12502290
+PRJ10638,Tirumalagiri Project 639,Sushant Lok,2023-07-29,In Progress,13827540
+PRJ10639,Cult Project 640,Tilak Nagar,2024-02-11,In Progress,19175566
+PRJ10640,Sushant Lok Project 641,Dr. Paws,2023-09-03,In Progress,1493524
+PRJ10641,Dr. Paws Project 642,Spectrum Mall,2024-07-19,On Hold,16442919
+PRJ10642,World Mark Project 643,Sec-69,2023-11-26,In Progress,10966676
+PRJ10643,Orion Project 644,Newme,2023-10-17,Completed,16711119
+PRJ10644,Chaayos Project 645,Sec-69,2024-01-25,In Progress,6428226
+PRJ10645,Dr. Paws Project 646,BN Reddy,2024-04-22,Completed,44581100
+PRJ10646,Cult Project 647,Newme,2024-06-30,Completed,29882826
+PRJ10647,Orion Project 648,Litestore,2024-10-26,Completed,34115565
+PRJ10648,Biggies Project 649,Litestore,2024-01-03,Completed,39563976
+PRJ10649,Cult Project 650,Sec-69,2023-11-12,In Progress,25172889
+PRJ10650,Sec-69 Project 651,Litestore,2023-09-25,On Hold,4802554
+PRJ10651,Newme Project 652,Inorbit,2024-01-04,Completed,27086774
+PRJ10652,Orion Project 653,Dr. Paws,2024-06-09,In Progress,29548635
+PRJ10653,Newme Project 654,Indra Nagar,2024-05-24,Completed,37399254
+PRJ10654,Tirumalagiri Project 655,World Mark,2024-04-22,In Progress,21867148
+PRJ10655,Neemans Project 656,Orion,2023-04-11,Completed,6815225
+PRJ10656,Noida 104 Project 657,Inorbit,2024-04-25,On Hold,14546907
+PRJ10657,Biggies Project 658,Sec-69,2023-11-24,Completed,18472574
+PRJ10658,Inorbit Project 659,LightStore,2023-07-28,On Hold,32472903
+PRJ10659,Ithum Project 660,Inorbit,2024-01-15,On Hold,28753526
+PRJ10660,World Mark Project 661,Orion,2023-11-17,In Progress,18126788
+PRJ10661,Litestore Project 662,Sushant Lok,2024-02-28,Completed,49332505
+PRJ10662,Sec-69 Project 663,Orion,2023-02-16,Completed,30485854
+PRJ10663,Sec-69 Project 664,LightStore,2024-07-30,On Hold,12242726
+PRJ10664,Neemans Project 665,Tirumalagiri,2023-08-15,Completed,5538232
+PRJ10665,Litestore Project 666,Biggies,2023-05-30,In Progress,8066527
+PRJ10666,LightStore Project 667,World Mark,2023-01-17,On Hold,12674908
+PRJ10667,Neemans Project 668,Noida 104,2023-09-25,On Hold,8453728
+PRJ10668,Noida 104 Project 669,Inorbit,2024-07-20,In Progress,9735068
+PRJ10669,Cult Project 670,Inorbit,2024-08-21,In Progress,14612211
+PRJ10670,LightStore Project 671,LightStore,2024-08-16,In Progress,9081993
+PRJ10671,Noida 104 Project 672,BN Reddy,2024-03-03,Completed,44889889
+PRJ10672,BN Reddy Project 673,Tilak Nagar,2023-10-30,In Progress,4471570
+PRJ10673,BN Reddy Project 674,Tilak Nagar,2023-06-06,In Progress,26463314
+PRJ10674,Biggies Project 675,Indra Nagar,2023-07-20,On Hold,20814643
+PRJ10675,Chaayos Project 676,Litestore,2023-12-04,Completed,49127742
+PRJ10676,Noida 104 Project 677,Biggies,2023-08-24,On Hold,6045926
+PRJ10677,Orion Project 678,Sec-69,2024-01-24,On Hold,20193852
+PRJ10678,Neemans Project 679,Newme,2024-08-06,In Progress,48488786
+PRJ10679,LightStore Project 680,Ithum,2023-09-09,Completed,43342603
+PRJ10680,Sec-69 Project 681,Dr. Paws,2024-05-26,In Progress,40945068
+PRJ10681,Neemans Project 682,Tirumalagiri,2024-07-17,On Hold,13266190
+PRJ10682,Noida 104 Project 683,World Mark,2024-11-01,Completed,8958936
+PRJ10683,Dr. Paws Project 684,Sushant Lok,2024-12-02,On Hold,33597839
+PRJ10684,World Mark Project 685,Neemans,2023-12-12,On Hold,46504111
+PRJ10685,Sushant Lok Project 686,Tilak Nagar,2023-09-21,Completed,28059763
+PRJ10686,Indra Nagar Project 687,Neemans,2024-05-15,In Progress,28794828
+PRJ10687,World Mark Project 688,LightStore,2024-10-19,In Progress,14358965
+PRJ10688,Chaayos Project 689,Chaayos,2024-05-17,On Hold,38589900
+PRJ10689,Tilak Nagar Project 690,Litestore,2024-04-16,In Progress,9758666
+PRJ10690,Spectrum Mall Project 691,Ithum,2023-06-22,Completed,16522122
+PRJ10691,Cult Project 692,Inorbit,2023-12-27,Completed,21559104
+PRJ10692,Indra Nagar Project 693,Tilak Nagar,2023-06-23,In Progress,25626714
+PRJ10693,Tirumalagiri Project 694,Newme,2023-05-24,In Progress,12499282
+PRJ10694,Neemans Project 695,Indra Nagar,2024-07-13,On Hold,6184423
+PRJ10695,Indra Nagar Project 696,Chaayos,2024-05-15,Completed,30725692
+PRJ10696,World Mark Project 697,Orion,2023-07-08,In Progress,14787212
+PRJ10697,Inorbit Project 698,Inorbit,2024-07-09,In Progress,29271292
+PRJ10698,Newme Project 699,World Mark,2024-10-19,In Progress,8140954
+PRJ10699,Indra Nagar Project 700,Cult,2023-03-02,On Hold,24316435
+PRJ10700,Litestore Project 701,Indra Nagar,2024-06-20,Completed,26863177
+PRJ10701,Tilak Nagar Project 702,Dr. Paws,2023-02-04,On Hold,3065265
+PRJ10702,Ithum Project 703,BN Reddy,2023-03-18,Completed,17161912
+PRJ10703,Sec-69 Project 704,Tilak Nagar,2024-11-15,Completed,7153527
+PRJ10704,Sushant Lok Project 705,World Mark,2023-02-19,On Hold,3637061
+PRJ10705,Tirumalagiri Project 706,Orion,2023-01-07,In Progress,49503032
+PRJ10706,Inorbit Project 707,BN Reddy,2024-02-27,On Hold,16456515
+PRJ10707,Indra Nagar Project 708,Chaayos,2023-05-21,In Progress,40588785
+PRJ10708,Noida 104 Project 709,World Mark,2024-10-07,On Hold,13104712
+PRJ10709,Ithum Project 710,Orion,2023-08-25,In Progress,34234385
+PRJ10710,Spectrum Mall Project 711,Cult,2023-03-11,On Hold,38131279
+PRJ10711,Orion Project 712,Spectrum Mall,2024-12-25,Completed,29984118
+PRJ10712,Chaayos Project 713,Neemans,2023-06-04,In Progress,23843021
+PRJ10713,Ithum Project 714,Spectrum Mall,2023-01-10,On Hold,20886125
+PRJ10714,Inorbit Project 715,Newme,2023-08-12,On Hold,17768979
+PRJ10715,Orion Project 716,Newme,2024-06-01,In Progress,46511693
+PRJ10716,Inorbit Project 717,Dr. Paws,2024-04-11,Completed,41615661
+PRJ10717,Noida 104 Project 718,LightStore,2024-01-18,On Hold,48268832
+PRJ10718,Sec-69 Project 719,Tirumalagiri,2023-03-03,In Progress,6652713
+PRJ10719,BN Reddy Project 720,Newme,2024-09-24,In Progress,36677940
+PRJ10720,Spectrum Mall Project 721,Tirumalagiri,2024-10-15,Completed,46947853
+PRJ10721,Cult Project 722,Inorbit,2024-11-13,Completed,9471037
+PRJ10722,Tirumalagiri Project 723,Sec-69,2024-09-23,Completed,3791565
+PRJ10723,Spectrum Mall Project 724,Cult,2024-05-09,Completed,37185472
+PRJ10724,Litestore Project 725,Chaayos,2024-11-06,On Hold,28936419
+PRJ10725,Tirumalagiri Project 726,Cult,2024-05-14,On Hold,42170524
+PRJ10726,Biggies Project 727,Ithum,2023-01-17,Completed,7418733
+PRJ10727,World Mark Project 728,Biggies,2023-01-07,Completed,39865732
+PRJ10728,Ithum Project 729,Newme,2024-06-28,Completed,10480552
+PRJ10729,Spectrum Mall Project 730,Sushant Lok,2024-07-18,Completed,8600969
+PRJ10730,Ithum Project 731,Sec-69,2024-02-26,In Progress,8631157
+PRJ10731,Sec-69 Project 732,Tilak Nagar,2023-01-13,In Progress,40821449
+PRJ10732,Ithum Project 733,Indra Nagar,2023-01-18,In Progress,33427262
+PRJ10733,Sushant Lok Project 734,Neemans,2024-06-26,In Progress,26391739
+PRJ10734,Cult Project 735,LightStore,2023-10-09,On Hold,18262109
+PRJ10735,Tilak Nagar Project 736,Orion,2024-07-02,In Progress,43921427
+PRJ10736,Biggies Project 737,LightStore,2023-10-21,In Progress,19926033
+PRJ10737,Chaayos Project 738,Neemans,2023-01-18,In Progress,40921672
+PRJ10738,Orion Project 739,Dr. Paws,2024-05-29,In Progress,22237178
+PRJ10739,Indra Nagar Project 740,Orion,2024-12-15,Completed,19158749
+PRJ10740,Tirumalagiri Project 741,Indra Nagar,2024-11-21,Completed,23402649
+PRJ10741,Sushant Lok Project 742,Sec-69,2024-03-16,Completed,15418205
+PRJ10742,Orion Project 743,Inorbit,2023-07-03,Completed,37506664
+PRJ10743,Tirumalagiri Project 744,Chaayos,2023-04-20,In Progress,25384659
+PRJ10744,Tirumalagiri Project 745,Neemans,2023-04-09,On Hold,11994528
+PRJ10745,Inorbit Project 746,Tirumalagiri,2024-06-20,Completed,45028941
+PRJ10746,Cult Project 747,Sec-69,2023-06-02,In Progress,19502615
+PRJ10747,Chaayos Project 748,Sushant Lok,2023-09-04,Completed,27405867
+PRJ10748,LightStore Project 749,Cult,2023-07-16,Completed,45370369
+PRJ10749,Orion Project 750,Tilak Nagar,2024-09-26,Completed,31399781
+PRJ10750,BN Reddy Project 751,Noida 104,2024-06-23,Completed,6286453
+PRJ10751,Orion Project 752,Orion,2023-09-16,In Progress,47021690
+PRJ10752,LightStore Project 753,Newme,2023-12-29,In Progress,31571549
+PRJ10753,Noida 104 Project 754,LightStore,2023-10-01,In Progress,17077828
+PRJ10754,World Mark Project 755,Indra Nagar,2024-02-11,On Hold,7393968
+PRJ10755,Tirumalagiri Project 756,Cult,2023-03-22,Completed,39804247
+PRJ10756,Sushant Lok Project 757,Sec-69,2024-01-18,On Hold,31193601
+PRJ10757,Tilak Nagar Project 758,World Mark,2024-02-20,On Hold,26906324
+PRJ10758,World Mark Project 759,Orion,2024-04-15,On Hold,44747683
+PRJ10759,Indra Nagar Project 760,Noida 104,2024-08-01,In Progress,39535562
+PRJ10760,Sushant Lok Project 761,Indra Nagar,2023-09-07,In Progress,8007907
+PRJ10761,Spectrum Mall Project 762,Litestore,2024-12-14,Completed,15930242
+PRJ10762,World Mark Project 763,Chaayos,2023-08-20,In Progress,12800212
+PRJ10763,Inorbit Project 764,Tilak Nagar,2023-11-04,In Progress,37325341
+PRJ10764,Ithum Project 765,World Mark,2024-12-01,On Hold,2159856
+PRJ10765,LightStore Project 766,Chaayos,2023-03-24,In Progress,28709539
+PRJ10766,Ithum Project 767,Tilak Nagar,2024-10-31,Completed,38241705
+PRJ10767,Orion Project 768,Sushant Lok,2024-10-27,Completed,43899899
+PRJ10768,Neemans Project 769,Tilak Nagar,2023-02-02,On Hold,17433047
+PRJ10769,Biggies Project 770,Tilak Nagar,2023-04-06,In Progress,41152237
+PRJ10770,Spectrum Mall Project 771,Sushant Lok,2024-02-20,On Hold,5976271
+PRJ10771,Neemans Project 772,Cult,2024-01-24,Completed,42399388
+PRJ10772,Sushant Lok Project 773,BN Reddy,2024-01-22,Completed,6810689
+PRJ10773,Litestore Project 774,Tirumalagiri,2024-07-19,In Progress,20165721
+PRJ10774,Biggies Project 775,Dr. Paws,2024-05-02,In Progress,39966121
+PRJ10775,Biggies Project 776,BN Reddy,2023-02-27,Completed,7920913
+PRJ10776,Tirumalagiri Project 777,World Mark,2024-10-14,Completed,11847944
+PRJ10777,Ithum Project 778,Ithum,2023-01-10,On Hold,36251502
+PRJ10778,Noida 104 Project 779,Cult,2024-12-20,On Hold,36141809
+PRJ10779,Tilak Nagar Project 780,World Mark,2023-06-25,On Hold,32236808
+PRJ10780,Sec-69 Project 781,Chaayos,2023-03-26,In Progress,34850448
+PRJ10781,LightStore Project 782,World Mark,2024-05-26,In Progress,27364860
+PRJ10782,Neemans Project 783,Orion,2024-03-20,Completed,12964053
+PRJ10783,Biggies Project 784,Neemans,2024-10-22,In Progress,17611952
+PRJ10784,LightStore Project 785,Noida 104,2023-12-06,In Progress,9489087
+PRJ10785,Orion Project 786,Spectrum Mall,2024-08-02,In Progress,45468303
+PRJ10786,World Mark Project 787,Newme,2023-04-08,In Progress,29377894
+PRJ10787,Litestore Project 788,Dr. Paws,2024-06-24,In Progress,20342145
+PRJ10788,LightStore Project 789,World Mark,2023-02-13,In Progress,23369287
+PRJ10789,Cult Project 790,Sushant Lok,2023-08-24,In Progress,47390525
+PRJ10790,Sushant Lok Project 791,Spectrum Mall,2023-08-05,In Progress,8090894
+PRJ10791,Newme Project 792,Litestore,2024-12-09,Completed,29518377
+PRJ10792,Ithum Project 793,Inorbit,2024-08-03,Completed,25541490
+PRJ10793,Dr. Paws Project 794,Tirumalagiri,2024-05-01,On Hold,30766985
+PRJ10794,Dr. Paws Project 795,Litestore,2023-10-05,On Hold,1396454
+PRJ10795,Sushant Lok Project 796,Newme,2023-02-17,On Hold,43670133
+PRJ10796,LightStore Project 797,Chaayos,2023-03-18,In Progress,46639855
+PRJ10797,Newme Project 798,Inorbit,2024-12-01,On Hold,28474093
+PRJ10798,Tirumalagiri Project 799,Dr. Paws,2023-10-15,On Hold,34984216
+PRJ10799,Neemans Project 800,LightStore,2024-07-10,Completed,46163719
+PRJ10800,Cult Project 801,Biggies,2024-07-31,In Progress,35508312
+PRJ10801,Noida 104 Project 802,Dr. Paws,2024-11-04,In Progress,8050683
+PRJ10802,LightStore Project 803,Biggies,2023-02-03,In Progress,29026274
+PRJ10803,Tirumalagiri Project 804,Dr. Paws,2023-07-03,In Progress,30532395
+PRJ10804,Tirumalagiri Project 805,Spectrum Mall,2023-11-19,On Hold,21494468
+PRJ10805,Inorbit Project 806,LightStore,2023-01-17,Completed,36953990
+PRJ10806,Spectrum Mall Project 807,Tilak Nagar,2023-08-01,In Progress,46751167
+PRJ10807,Litestore Project 808,BN Reddy,2024-08-24,In Progress,46315641
+PRJ10808,Dr. Paws Project 809,Sushant Lok,2023-05-28,Completed,22816549
+PRJ10809,Ithum Project 810,Tirumalagiri,2024-12-30,In Progress,6105283
+PRJ10810,Tirumalagiri Project 811,Ithum,2024-02-12,In Progress,49249639
+PRJ10811,Neemans Project 812,Dr. Paws,2023-03-20,Completed,42025455
+PRJ10812,Chaayos Project 813,Biggies,2023-11-03,In Progress,6670803
+PRJ10813,BN Reddy Project 814,LightStore,2023-06-16,In Progress,46081673
+PRJ10814,Tirumalagiri Project 815,World Mark,2024-07-31,On Hold,43559870
+PRJ10815,Chaayos Project 816,Dr. Paws,2023-09-04,Completed,26182484
+PRJ10816,Noida 104 Project 817,Spectrum Mall,2024-08-03,On Hold,29768134
+PRJ10817,Dr. Paws Project 818,Ithum,2024-02-03,Completed,20250634
+PRJ10818,Newme Project 819,Neemans,2024-11-24,Completed,3210701
+PRJ10819,Newme Project 820,World Mark,2024-07-07,In Progress,17092263
+PRJ10820,Noida 104 Project 821,Indra Nagar,2023-12-06,Completed,40241246
+PRJ10821,LightStore Project 822,BN Reddy,2024-01-29,On Hold,729285
+PRJ10822,Chaayos Project 823,Inorbit,2023-05-24,Completed,17008209
+PRJ10823,Orion Project 824,BN Reddy,2024-12-06,In Progress,20209350
+PRJ10824,Neemans Project 825,Spectrum Mall,2023-03-22,Completed,27101082
+PRJ10825,Sushant Lok Project 826,Litestore,2024-05-27,In Progress,46032853
+PRJ10826,Indra Nagar Project 827,Tirumalagiri,2023-12-21,In Progress,17644127
+PRJ10827,Sec-69 Project 828,Tirumalagiri,2023-02-24,Completed,17674183
+PRJ10828,Sec-69 Project 829,World Mark,2023-04-11,Completed,37006312
+PRJ10829,Sec-69 Project 830,Tilak Nagar,2024-03-23,Completed,22884788
+PRJ10830,Orion Project 831,Ithum,2023-08-26,In Progress,11617939
+PRJ10831,Tilak Nagar Project 832,Chaayos,2023-03-19,In Progress,22895756
+PRJ10832,BN Reddy Project 833,Indra Nagar,2023-12-15,On Hold,7472423
+PRJ10833,Inorbit Project 834,Chaayos,2024-09-11,On Hold,9231156
+PRJ10834,Inorbit Project 835,Indra Nagar,2024-09-20,On Hold,25169205
+PRJ10835,LightStore Project 836,Sec-69,2024-09-01,In Progress,21236810
+PRJ10836,Noida 104 Project 837,Litestore,2024-02-11,On Hold,45784872
+PRJ10837,Indra Nagar Project 838,Sushant Lok,2023-12-01,Completed,18438498
+PRJ10838,LightStore Project 839,LightStore,2023-01-31,Completed,29239123
+PRJ10839,Noida 104 Project 840,Spectrum Mall,2024-10-11,Completed,31797082
+PRJ10840,Sec-69 Project 841,Neemans,2023-10-07,On Hold,1148176
+PRJ10841,Dr. Paws Project 842,Chaayos,2024-04-06,Completed,33345100
+PRJ10842,Sec-69 Project 843,Spectrum Mall,2024-05-17,In Progress,9312780
+PRJ10843,Neemans Project 844,LightStore,2023-08-22,In Progress,48072981
+PRJ10844,Biggies Project 845,LightStore,2023-12-31,Completed,7858805
+PRJ10845,Biggies Project 846,Inorbit,2024-07-20,Completed,21023894
+PRJ10846,Ithum Project 847,Sec-69,2024-01-20,In Progress,4724809
+PRJ10847,Chaayos Project 848,Indra Nagar,2024-03-18,Completed,49845275
+PRJ10848,Litestore Project 849,Litestore,2023-07-10,In Progress,25358653
+PRJ10849,Orion Project 850,Inorbit,2024-11-27,On Hold,29971558
+PRJ10850,Litestore Project 851,World Mark,2024-08-22,On Hold,3820286
+PRJ10851,Sushant Lok Project 852,Inorbit,2024-11-07,In Progress,37623043
+PRJ10852,Chaayos Project 853,Dr. Paws,2024-01-25,On Hold,10890327
+PRJ10853,Litestore Project 854,World Mark,2023-03-29,On Hold,44953687
+PRJ10854,Cult Project 855,Sec-69,2024-09-25,In Progress,10654412
+PRJ10855,Indra Nagar Project 856,Indra Nagar,2023-10-30,Completed,9939042
+PRJ10856,Inorbit Project 857,Ithum,2023-09-10,On Hold,2309209
+PRJ10857,Sec-69 Project 858,Dr. Paws,2024-12-31,Completed,23867314
+PRJ10858,Tirumalagiri Project 859,Chaayos,2023-03-17,Completed,28459636
+PRJ10859,LightStore Project 860,BN Reddy,2023-03-26,On Hold,3752578
+PRJ10860,Dr. Paws Project 861,World Mark,2023-10-02,Completed,38888617
+PRJ10861,Orion Project 862,Tilak Nagar,2023-06-07,Completed,22937797
+PRJ10862,LightStore Project 863,Litestore,2024-01-25,On Hold,26457318
+PRJ10863,LightStore Project 864,Cult,2024-12-29,On Hold,22317756
+PRJ10864,Inorbit Project 865,Newme,2024-10-11,Completed,20337772
+PRJ10865,Chaayos Project 866,Sec-69,2023-06-07,Completed,28202196
+PRJ10866,Orion Project 867,Inorbit,2024-02-03,Completed,8184392
+PRJ10867,Ithum Project 868,Dr. Paws,2023-11-21,In Progress,9505442
+PRJ10868,Noida 104 Project 869,Newme,2024-01-05,In Progress,43158388
+PRJ10869,Biggies Project 870,Chaayos,2023-04-20,Completed,47332715
+PRJ10870,Indra Nagar Project 871,Orion,2023-04-04,On Hold,18978811
+PRJ10871,Neemans Project 872,World Mark,2023-01-06,In Progress,13901861
+PRJ10872,Sushant Lok Project 873,World Mark,2023-11-12,In Progress,32377977
+PRJ10873,Orion Project 874,BN Reddy,2024-03-31,Completed,20732341
+PRJ10874,Newme Project 875,Noida 104,2024-01-04,In Progress,1756625
+PRJ10875,Ithum Project 876,Dr. Paws,2023-10-04,Completed,8229554
+PRJ10876,Newme Project 877,Sec-69,2023-04-15,On Hold,35940625
+PRJ10877,Chaayos Project 878,Newme,2023-05-16,Completed,33116735
+PRJ10878,Dr. Paws Project 879,Inorbit,2023-03-31,On Hold,1841252
+PRJ10879,Litestore Project 880,World Mark,2023-07-11,In Progress,11487622
+PRJ10880,LightStore Project 881,World Mark,2024-03-17,In Progress,11938202
+PRJ10881,Sec-69 Project 882,Inorbit,2024-04-04,In Progress,33758691
+PRJ10882,Noida 104 Project 883,Chaayos,2024-07-24,In Progress,1475672
+PRJ10883,LightStore Project 884,Noida 104,2024-07-22,On Hold,5653375
+PRJ10884,Inorbit Project 885,Newme,2024-06-08,In Progress,40095846
+PRJ10885,Neemans Project 886,Tilak Nagar,2024-02-22,Completed,9337961
+PRJ10886,Inorbit Project 887,World Mark,2023-04-16,On Hold,32810932
+PRJ10887,LightStore Project 888,BN Reddy,2023-01-27,On Hold,12290048
+PRJ10888,BN Reddy Project 889,Spectrum Mall,2023-04-02,In Progress,5422349
+PRJ10889,Ithum Project 890,Ithum,2023-12-29,In Progress,12537023
+PRJ10890,Tilak Nagar Project 891,Orion,2024-07-21,On Hold,36252213
+PRJ10891,Sushant Lok Project 892,Neemans,2023-04-06,Completed,42856975
+PRJ10892,Tirumalagiri Project 893,Cult,2024-09-03,Completed,41595883
+PRJ10893,Inorbit Project 894,Litestore,2024-09-04,In Progress,20160585
+PRJ10894,Chaayos Project 895,Tirumalagiri,2023-11-29,In Progress,33570214
+PRJ10895,Sec-69 Project 896,Tilak Nagar,2024-01-30,In Progress,10646723
+PRJ10896,Dr. Paws Project 897,BN Reddy,2023-01-13,On Hold,15010813
+PRJ10897,Indra Nagar Project 898,Sushant Lok,2023-10-26,Completed,44868623
+PRJ10898,Spectrum Mall Project 899,Neemans,2024-02-28,On Hold,1143595
+PRJ10899,Sec-69 Project 900,Ithum,2024-02-02,On Hold,4732672
+PRJ10900,Ithum Project 901,Ithum,2023-03-28,Completed,10790370
+PRJ10901,Cult Project 902,Inorbit,2024-07-26,On Hold,1813344
+PRJ10902,Chaayos Project 903,Biggies,2023-09-06,In Progress,9481054
+PRJ10903,Orion Project 904,Sec-69,2024-08-08,On Hold,29360557
+PRJ10904,Noida 104 Project 905,LightStore,2024-06-17,On Hold,21360515
+PRJ10905,Noida 104 Project 906,Tirumalagiri,2023-06-23,Completed,44687250
+PRJ10906,Cult Project 907,Biggies,2024-12-02,On Hold,40963456
+PRJ10907,Ithum Project 908,Neemans,2024-01-25,On Hold,17419959
+PRJ10908,Noida 104 Project 909,Newme,2023-06-23,In Progress,13341460
+PRJ10909,Dr. Paws Project 910,Chaayos,2023-05-23,On Hold,19294774
+PRJ10910,Litestore Project 911,Inorbit,2023-10-03,In Progress,29719600
+PRJ10911,Tirumalagiri Project 912,Litestore,2023-11-05,Completed,13769150
+PRJ10912,Tilak Nagar Project 913,Inorbit,2023-10-02,On Hold,31395371
+PRJ10913,Inorbit Project 914,Chaayos,2024-05-19,Completed,20765877
+PRJ10914,Ithum Project 915,Spectrum Mall,2023-05-30,In Progress,27826335
+PRJ10915,Litestore Project 916,World Mark,2023-03-06,Completed,22088263
+PRJ10916,Noida 104 Project 917,Chaayos,2023-06-21,In Progress,15076055
+PRJ10917,Indra Nagar Project 918,Sushant Lok,2024-03-21,In Progress,47448439
+PRJ10918,Tirumalagiri Project 919,Sushant Lok,2023-10-10,In Progress,38298487
+PRJ10919,Chaayos Project 920,LightStore,2024-03-07,In Progress,7435602
+PRJ10920,Tirumalagiri Project 921,LightStore,2023-11-03,On Hold,43489165
+PRJ10921,World Mark Project 922,Litestore,2024-05-10,In Progress,24627844
+PRJ10922,Indra Nagar Project 923,Litestore,2023-03-20,In Progress,44780335
+PRJ10923,Spectrum Mall Project 924,World Mark,2024-01-05,On Hold,40092835
+PRJ10924,Spectrum Mall Project 925,Tilak Nagar,2023-09-15,Completed,21548068
+PRJ10925,Neemans Project 926,Orion,2023-09-10,In Progress,1612231
+PRJ10926,Litestore Project 927,Neemans,2024-10-02,Completed,13799529
+PRJ10927,Spectrum Mall Project 928,Biggies,2024-05-22,On Hold,27310894
+PRJ10928,Indra Nagar Project 929,Newme,2024-08-31,In Progress,31857172
+PRJ10929,Tirumalagiri Project 930,Orion,2024-09-23,In Progress,13265440
+PRJ10930,LightStore Project 931,Tirumalagiri,2023-07-20,Completed,7398126
+PRJ10931,BN Reddy Project 932,Cult,2024-04-13,On Hold,41829047
+PRJ10932,Sushant Lok Project 933,World Mark,2023-04-20,In Progress,49227908
+PRJ10933,Dr. Paws Project 934,Sushant Lok,2023-05-19,Completed,26521664
+PRJ10934,Inorbit Project 935,Noida 104,2023-11-08,In Progress,8998125
+PRJ10935,Chaayos Project 936,World Mark,2023-01-07,In Progress,13979213
+PRJ10936,Spectrum Mall Project 937,Inorbit,2024-02-10,In Progress,1410338
+PRJ10937,Ithum Project 938,Sushant Lok,2023-12-07,On Hold,45757791
+PRJ10938,Spectrum Mall Project 939,Newme,2024-09-27,On Hold,6328679
+PRJ10939,Neemans Project 940,Sec-69,2024-01-25,In Progress,29037566
+PRJ10940,BN Reddy Project 941,Chaayos,2023-12-04,In Progress,14065733
+PRJ10941,Tilak Nagar Project 942,Chaayos,2024-03-26,On Hold,27931811
+PRJ10942,Cult Project 943,LightStore,2023-12-09,Completed,32745309
+PRJ10943,Sushant Lok Project 944,BN Reddy,2024-03-16,In Progress,41572219
+PRJ10944,Inorbit Project 945,Tirumalagiri,2024-10-28,Completed,10717853
+PRJ10945,Indra Nagar Project 946,Tilak Nagar,2024-08-31,On Hold,1044294
+PRJ10946,Dr. Paws Project 947,Indra Nagar,2023-05-20,On Hold,7275839
+PRJ10947,Biggies Project 948,Indra Nagar,2023-11-04,Completed,45050923
+PRJ10948,Tilak Nagar Project 949,Noida 104,2023-11-25,On Hold,43757559
+PRJ10949,World Mark Project 950,Chaayos,2024-09-09,In Progress,30071949
+PRJ10950,Sec-69 Project 951,Newme,2024-12-12,Completed,30225585
+PRJ10951,Tirumalagiri Project 952,Spectrum Mall,2023-07-25,Completed,33419315
+PRJ10952,Inorbit Project 953,Chaayos,2024-05-05,Completed,9180878
+PRJ10953,Dr. Paws Project 954,Inorbit,2023-11-18,In Progress,45763391
+PRJ10954,Biggies Project 955,Inorbit,2023-07-01,In Progress,21229141
+PRJ10955,Ithum Project 956,Tilak Nagar,2024-02-12,On Hold,19465357
+PRJ10956,Sushant Lok Project 957,World Mark,2023-11-23,Completed,26186426
+PRJ10957,Newme Project 958,Newme,2023-10-26,On Hold,2824815
+PRJ10958,LightStore Project 959,Sushant Lok,2024-12-12,Completed,8731027
+PRJ10959,Inorbit Project 960,Noida 104,2024-10-10,On Hold,37032664
+PRJ10960,Tirumalagiri Project 961,Litestore,2024-05-17,Completed,4598534
+PRJ10961,Neemans Project 962,Newme,2024-08-12,In Progress,30356029
+PRJ10962,Cult Project 963,Indra Nagar,2023-09-06,On Hold,12644781
+PRJ10963,Sec-69 Project 964,Tilak Nagar,2023-11-30,On Hold,19770133
+PRJ10964,Orion Project 965,Dr. Paws,2024-01-21,On Hold,14790340
+PRJ10965,Litestore Project 966,Neemans,2023-10-15,On Hold,18105799
+PRJ10966,LightStore Project 967,Tilak Nagar,2024-02-07,Completed,36092772
+PRJ10967,Sushant Lok Project 968,Newme,2024-01-09,In Progress,15207525
+PRJ10968,Cult Project 969,LightStore,2023-04-27,On Hold,28537030
+PRJ10969,Sushant Lok Project 970,Litestore,2024-07-31,On Hold,24064495
+PRJ10970,Indra Nagar Project 971,Litestore,2023-07-24,In Progress,33351723
+PRJ10971,Chaayos Project 972,Spectrum Mall,2024-08-29,Completed,46873072
+PRJ10972,Orion Project 973,Orion,2024-07-12,Completed,36762319
+PRJ10973,Neemans Project 974,World Mark,2023-07-04,On Hold,11139549
+PRJ10974,Inorbit Project 975,Tilak Nagar,2024-11-29,On Hold,2043565
+PRJ10975,Neemans Project 976,LightStore,2024-07-17,Completed,13482070
+PRJ10976,Newme Project 977,Chaayos,2023-01-28,In Progress,29956358
+PRJ10977,Tirumalagiri Project 978,Ithum,2024-04-17,In Progress,3045578
+PRJ10978,LightStore Project 979,Biggies,2024-12-26,On Hold,25070129
+PRJ10979,Tilak Nagar Project 980,Sushant Lok,2023-08-03,In Progress,30043721
+PRJ10980,Ithum Project 981,Ithum,2024-03-24,On Hold,17045073
+PRJ10981,Indra Nagar Project 982,Newme,2023-10-26,On Hold,38660154
+PRJ10982,Tirumalagiri Project 983,LightStore,2024-12-10,Completed,5776614
+PRJ10983,Tirumalagiri Project 984,Sec-69,2023-03-12,On Hold,4219320
+PRJ10984,Orion Project 985,Sushant Lok,2024-02-23,In Progress,36545343
+PRJ10985,Inorbit Project 986,Chaayos,2024-11-20,In Progress,25026820
+PRJ10986,Sushant Lok Project 987,Tilak Nagar,2024-05-26,On Hold,34575919
+PRJ10987,Newme Project 988,Litestore,2023-05-23,Completed,22023953
+PRJ10988,BN Reddy Project 989,Noida 104,2024-10-10,On Hold,12696901
+PRJ10989,Biggies Project 990,Noida 104,2023-11-07,In Progress,41045565
+PRJ10990,Sec-69 Project 991,Newme,2023-09-05,On Hold,40071086
+PRJ10991,Tilak Nagar Project 992,Litestore,2023-09-16,On Hold,34887475
+PRJ10992,Newme Project 993,Sec-69,2024-11-05,In Progress,13971184
+PRJ10993,Chaayos Project 994,Sec-69,2023-06-07,Completed,29716418
+PRJ10994,Ithum Project 995,Spectrum Mall,2024-03-09,In Progress,18368208
+PRJ10995,Indra Nagar Project 996,Noida 104,2024-01-22,Completed,5033313
+PRJ10996,Spectrum Mall Project 997,Dr. Paws,2023-03-17,On Hold,45907022
+PRJ10997,Tilak Nagar Project 998,Cult,2024-04-04,In Progress,7272522
+PRJ10998,Ithum Project 999,Chaayos,2024-09-04,In Progress,47536749
+PRJ10999,Cult Project 1000,Dr. Paws,2024-05-05,Completed,22577286
